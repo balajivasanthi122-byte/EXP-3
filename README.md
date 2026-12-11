@@ -32,6 +32,8 @@ To create a 3D solid model of a Stepped Cross-Bored Shaft using 3DEXPERIENCE CAT
 
 # OUTPUT
 
+<img width="1600" height="715" alt="image" src="https://github.com/user-attachments/assets/b6eae2a9-9951-420e-a7e2-8e3b8dc25b0a" />
+<img width="1579" height="817" alt="image" src="https://github.com/user-attachments/assets/dedb9310-604c-4c6c-8ef2-65661dcd554c" />
 <img width="720" height="391" alt="image" src="https://github.com/user-attachments/assets/093eec6b-a3cc-4ad6-a227-0eaca3cc46d6" />
 
 # RESULT
